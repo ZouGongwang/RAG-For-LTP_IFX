@@ -76,7 +76,7 @@ llm:
     num_ctx: 8192
   openai_compat:                # company LiteLLM gateway (OpenAI-compatible)
     base_url: "https://litellm.icp.infineon.com/v1"   # LITELLM_API_BASE from the IT doc + /v1
-    model: "gpt-5"              # or claude-sonnet-4.6 — must match the gateway model id
+    model: "gpt-6-sol"              # or claude-sonnet-4.6 — must match the gateway model id
     api_key_env: LLM_API_KEY
     temperature: null           # null = model default; dropped automatically if a model rejects it
     timeout_s: 120

@@ -160,7 +160,7 @@ flowchart TB
 | Work | Where it runs |
 |---|---|
 | Confluence download, Docling, OCR, chunking, embeddings, BM25, Chroma | Laptop |
-| Answer text and image captions | Company LiteLLM gateway (`gpt-5` by default) |
+| Answer text and image captions | Company LiteLLM gateway (`gpt-6-sol` by default) |
 | The index | `data/` on the laptop, not in Confluence and not in the gateway |
 
 The gateway never sees the whole space. It sees one image during ingest, or the few passages chosen for a question.

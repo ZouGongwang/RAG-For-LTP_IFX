@@ -78,6 +78,6 @@ back to `ollama`. MCP: fill in `llm.mcp`, run `python -m rag mcp-tools`, then `l
    downloaded the models (`paths.models_dir`).
 3. `python -m rag doctor` all OK (set `device: cpu` if there is no NVIDIA GPU).
 4. `python -m rag ingest`, then run it again: second run must report `unchanged=4`.
-5. `python -m rag eval` hit rate matches the Mac run.
+5. `python -m rag eval` 
 6. `python -m rag serve` and try a query at http://127.0.0.1:8000/docs.
 7. `python -m pytest`.
