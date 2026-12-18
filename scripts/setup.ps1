@@ -6,7 +6,7 @@ Set-Location (Join-Path $PSScriptRoot "..")
 
 py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --upgrade pip
-# Behind a company proxy add e.g.:  --proxy http://proxy.company.com:8080
+
 if ($Lite) {
     .\.venv\Scripts\pip.exe install -e ".[cloud,dev]"
     Write-Host "Lite install: set 'parsing.backend: simple' in config.yaml"
